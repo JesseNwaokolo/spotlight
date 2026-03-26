@@ -72,7 +72,7 @@ const CommentsModal = ({ postId, onClose, visible }: CommentsModalProps) => {
               renderItem={({ item }) => <Comment comment={item} />}
               keyExtractor={(item) => item._id}
               contentContainerStyle={styles.commentsList}
-              
+              keyboardShouldPersistTaps="handled"
             />
          
         )}

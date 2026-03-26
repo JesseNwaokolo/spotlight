@@ -6,18 +6,27 @@
   "build": {
     "development": {
       "developmentClient": true,
-      "distribution": "internal"
+      "distribution": "internal",
+      
     },
     "preview": {
       "distribution": "internal",
-      "android" :{
-        "buildType" : "apk"
-      }
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_Y2hhcm1lZC1zdG9yay00My5jbGVyay5hY2NvdW50cy5kZXYk",
+        "EXPO_PUBLIC_CONVEX_URL": "https://hushed-buffalo-298.convex.cloud"
+      },
     },
     "production": {
+      "env": {
+        "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_Y2hhcm1lZC1zdG9yay00My5jbGVyay5hY2NvdW50cy5kZXYk",
+        "EXPO_PUBLIC_CONVEX_URL": "https://hushed-buffalo-298.convex.cloud"
+      },
       "autoIncrement": true,
-         "android" :{
-        "buildType" : "app-bundle"
+      "android": {
+        "buildType": "app-bundle"
       }
     }
   },

@@ -9,6 +9,7 @@ import { styles } from "@/styles/feed.styles";
 import { useAuth } from "@clerk/clerk-expo";
 import { Ionicons } from "@expo/vector-icons";
 import { useQuery } from "convex/react";
+import { StatusBar } from "expo-status-bar";
 import { useState } from "react";
 import {
   FlatList,
@@ -38,7 +39,7 @@ export default function Index() {
   };
   return (
     <SafeAreaView style={styles.container}>
-      {/* <StatusBar barStyle={"light-content"} backgroundColor={"black"} /> */}
+       <StatusBar style="light" /> 
       {/* HEAD */}
       <View style={styles.header}>
         <Text style={styles.headerTitle}>Spotlight</Text>

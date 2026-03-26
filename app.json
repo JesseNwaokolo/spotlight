@@ -2,7 +2,7 @@
   "expo": {
     "name": "SpotLight",
     "slug": "spotlight-new",
-    "version": "1.0.1",
+    "version": "1.0.3",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "spotlightnew",
@@ -35,7 +35,9 @@
           "backgroundColor": "#ffffff"
         }
       ],
-      "expo-secure-store"
+      "expo-secure-store",
+      "expo-font",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true
@@ -43,8 +45,9 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "73c46db0-dc7c-41d7-8206-e89a1e337f3e"
+        "projectId": "f91b2b4d-e7c2-417e-b57c-453cbcf7e8fd"
       }
-    }
+    },
+    "owner": "jessecn"
   }
 }

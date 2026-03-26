@@ -15,6 +15,7 @@ import {
   TouchableOpacity,
   View
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 
 const UserProfileScreen = () => {
   const { id } = useLocalSearchParams();
@@ -40,7 +41,7 @@ const UserProfileScreen = () => {
   if (profile === undefined || posts === undefined || isFollowing === undefined)
     return <Loader />;
   return (
-    <View style={styles.container}>
+    <SafeAreaView style={styles.container}>
       <View style={styles.header}>
         <TouchableOpacity onPress={handleBack}>
           <Ionicons name="arrow-back" size={24} color={COLORS.white} />
@@ -122,7 +123,7 @@ const UserProfileScreen = () => {
           )}
         </View>
       </ScrollView>
-    </View>
+    </SafeAreaView>
   );
 };
 

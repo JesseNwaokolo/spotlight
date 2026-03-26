@@ -12,7 +12,7 @@ import {
   Text,
   TextInput,
   TouchableOpacity,
-  View
+  View,
 } from "react-native";
 
 import { api } from "@/convex/_generated/api";
@@ -26,7 +26,6 @@ const Create = () => {
   const router = useRouter();
   const { user } = useUser();
 
-
   const [isSharing, setIsSharing] = useState(false);
   const [caption, setCaption] = useState("");
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
@@ -36,7 +35,7 @@ const Create = () => {
       mediaTypes: "images",
       allowsEditing: true,
       aspect: [1, 1],
-      quality: 0.8,     
+      quality: 0.8,
     });
 
     if (!result.canceled) setSelectedImage(result.assets[0].uri);
@@ -59,7 +58,7 @@ const Create = () => {
           httpMethod: "POST",
           uploadType: FileSystem.FileSystemUploadType.BINARY_CONTENT,
           mimeType: "image/jpeg",
-        }
+        },
       );
 
       if (uploadResult.status !== 200) throw new Error("upload failed");
@@ -148,7 +147,6 @@ const Create = () => {
           contentContainerStyle={styles.scrollContent}
           bounces={false}
           keyboardShouldPersistTaps="handled"
-         
         >
           <View style={[styles.content, isSharing && styles.contentDisabled]}>
             {/* IMAGE */}
@@ -185,7 +183,6 @@ const Create = () => {
                   editable={!isSharing}
                   onChangeText={(text) => setCaption(text)}
                   placeholder="Write a caption..."
-                
                 />
               </View>
             </View>

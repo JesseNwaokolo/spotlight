@@ -16,7 +16,7 @@ export const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
     paddingHorizontal: 16,
-    paddingVertical: 12,
+    paddingVertical: 30,
     borderBottomWidth: 0.5,
     borderBottomColor: COLORS.surface,
   },
